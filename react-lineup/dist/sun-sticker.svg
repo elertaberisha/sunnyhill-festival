@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sun sticker">
+  <g fill="#ffc21a">
+    <circle cx="60" cy="60" r="30"/>
+    <g id="r">
+      <path d="M60 2 L67 22 L53 22 Z"/>
+      <path d="M60 118 L53 98 L67 98 Z"/>
+      <path d="M2 60 L22 53 L22 67 Z"/>
+      <path d="M118 60 L98 67 L98 53 Z"/>
+    </g>
+    <use href="#r" transform="rotate(30 60 60)"/>
+    <use href="#r" transform="rotate(60 60 60)"/>
+  </g>
+  <circle cx="60" cy="60" r="30" fill="none" stroke="#1c1c1e" stroke-width="3"/>
+  <text x="60" y="56" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="13" fill="#1c1c1e">SUNNY</text>
+  <text x="60" y="72" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="13" fill="#1c1c1e">2027</text>
+</svg>

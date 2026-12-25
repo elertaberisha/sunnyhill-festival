@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunny Hill Festival 2027 – Prishtina, 29 July – 1 August</title>
+  <meta name="description" content="Sunny Hill Festival 2027 in Prishtina: four days of music, 16 artists and three stages. See the lineup and schedule and buy your tickets.">
+  <meta name="keywords" content="Sunny Hill Festival, 2027, Prishtina, Kosovo, music festival, lineup, tickets">
+  <meta name="author" content="Student project team – Client-Side Web Programming, University of Prishtina">
+  <meta name="theme-color" content="#1c1c1e">
+  <meta property="og:title" content="Sunny Hill Festival 2027 – Prishtina, 29 July – 1 August">
+  <meta property="og:description" content="Sunny Hill Festival 2027 in Prishtina: four days of music, 16 artists and three stages. See the lineup and schedule and buy your tickets.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/hero-crowd.jpg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Sunny Hill Festival home">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">Sunny Hill<small>Festival 2027</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span class="visually-hidden">Open menu</span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lineup.html">Lineup</a></li>
+          <li><a href="program.html">Schedule</a></li>
+          <li><a href="info.html">Info &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a href="tickets.html">Tickets</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <aside class="announce" aria-label="Announcement">
+    <span>Early Bird tickets are live — save 15% with code <strong>EARLYBIRD</strong></span>
+    <img class="sun-sticker" src="img/sun-sticker.svg" alt="" width="64" height="64">
+    <a href="tickets.html">Buy now</a>
+  </aside>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-media" src="img/hero-crowd.jpg" alt="Black and white photo of a festival crowd raising their hands under stage lights" width="1920" height="1080">
+      <div class="container hero-content">
+        <div>
+          <span class="eyebrow">Prishtina · Kosovo</span>
+          <h1 id="hero-title">
+            <span class="line">Sunny Hill</span>
+            <span class="line">Festival</span>
+            <span class="line text-yellow">2027</span>
+          </h1>
+          <ul class="hero-meta">
+            <li><time datetime="2027-07-29">29 Jul</time> – <time datetime="2027-08-01">1 Aug</time></li>
+            <li>16 artists</li>
+            <li>3 stages</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tickets.html">Get tickets</a>
+            <a class="btn btn-ghost" href="lineup.html">See the lineup</a>
+          </div>
+        </div>
+        <div class="countdown-box">
+          <h2 class="eyebrow" id="countdown-title">The festival starts in</h2>
+          <ul class="countdown" id="countdown" aria-labelledby="countdown-title">
+            <li><strong data-unit="days">000</strong><span>Days</span></li>
+            <li><strong data-unit="hours">00</strong><span>Hours</span></li>
+            <li><strong data-unit="minutes">00</strong><span>Minutes</span></li>
+            <li><strong data-unit="seconds">00</strong><span>Seconds</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <ul id="marquee-list"></ul>
+    </div>
+
+    <section class="section" aria-labelledby="artists-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow pink">Headliners</span>
+            <h2 id="artists-title">The Artists</h2>
+          </div>
+          <div class="tabs" id="home-day-tabs" role="group" aria-label="Filter headliners by day">
+            <button class="chip" type="button" data-day="all" aria-pressed="true">All days</button>
+            <button class="chip" type="button" data-day="1" aria-pressed="false">Thu</button>
+            <button class="chip" type="button" data-day="2" aria-pressed="false">Fri</button>
+            <button class="chip" type="button" data-day="3" aria-pressed="false">Sat</button>
+            <button class="chip" type="button" data-day="4" aria-pressed="false">Sun</button>
+          </div>
+        </div>
+        <ul class="artist-grid" id="headliners" aria-live="polite"></ul>
+        <div class="center" style="display:flex;justify-content:center;margin-top:2.5rem">
+          <a class="btn btn-outline" href="lineup.html">See all artists</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="exp-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">The experience</span>
+            <h2 id="exp-title">More than a concert</h2>
+          </div>
+          <p class="lead">Three stages, a camping village and the best sunset view in Prishtina.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card feature-card reveal">
+            <span class="num">01</span>
+            <h3>Three stages</h3>
+            <p>Main Stage for the headliners, Hill Stage for indie and R&amp;B, Sunset Stage for DJ sets.</p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="num">02</span>
+            <h3>Sunset on the hill</h3>
+            <p>Every evening starts slow, with music on the hill while the sun goes down over the city.</p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="num">03</span>
+            <h3>Camp &amp; eat</h3>
+            <p>A camping village with showers, 30+ local food stands and free drinking water at every stage.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="stats-title">
+      <h2 id="stats-title" class="visually-hidden">The festival in numbers</h2>
+      <div class="container"><ul class="stats reveal">
+        <li><strong data-count="4">0</strong>Days</li>
+        <li><strong data-count="16">0</strong>Artists</li>
+        <li><strong data-count="3">0</strong>Stages</li>
+        <li><strong data-count="60000">0</strong>Expected visitors</li>
+      </ul></div>
+    </section>
+
+    <section class="section" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Updates</span>
+            <h2 id="news-title">Latest news</h2>
+          </div>
+        </div>
+        <div class="grid-2">
+          <article class="card news-card reveal">
+            <div class="media"><img src="img/news-lineup.jpg" alt="Stage lights cutting through haze above a crowd" loading="lazy" width="1200" height="750"></div>
+            <div class="body">
+              <time datetime="2026-12-01">01/12/2026</time>
+              <h3>First artists for 2027 announced</h3>
+              <p>The first names of the new edition are here. See who plays each night.</p>
+              <a class="btn-arrow" href="lineup.html" aria-label="Read more about the lineup">→</a>
+            </div>
+          </article>
+          <article class="card news-card reveal">
+            <div class="media"><img src="img/news-sunset.jpg" alt="Crowd in front of a low stage with soft evening light" loading="lazy" width="1200" height="750"></div>
+            <div class="body">
+              <time datetime="2026-11-20">20/11/2026</time>
+              <h3>New festival map: Hill Stage moves closer</h3>
+              <p>Hill Stage moves next to the entrance and the food area doubles in size.</p>
+              <a class="btn-arrow" href="info.html" aria-label="Read more about the festival map">→</a>
+            </div>
+          </article>
+          <article class="card news-card reveal">
+            <div class="media"><img src="img/news-tickets.jpg" alt="Festival crowd with light beams above the stage truss" loading="lazy" width="1200" height="750"></div>
+            <div class="body">
+              <time datetime="2026-11-05">05/11/2026</time>
+              <h3>Save 15% on festival tickets</h3>
+              <p>Enter EARLYBIRD at checkout to see your discount in the order summary.</p>
+              <a class="btn-arrow" href="tickets.html" aria-label="Read more about Early Bird tickets">→</a>
+            </div>
+          </article>
+          <article class="card news-card reveal">
+            <div class="media"><img src="img/banner-crowd.jpg" alt="Wide shot of a crowd under stage lights" loading="lazy" width="1920" height="700"></div>
+            <div class="body">
+              <time datetime="2026-10-19">19/10/2026</time>
+              <h3>Volunteer applications are open</h3>
+              <p>Join the 500+ people who help run the festival and get free entry on your days off.</p>
+              <a class="btn-arrow" href="contact.html" aria-label="Read more about volunteering">→</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-band" aria-labelledby="promo-title">
+      <div class="container promo-grid">
+        <h2 id="promo-title">Students pay less.</h2>
+        <p>Show your student card at the gate and save 10% on every ticket with the code STUDENT10.</p>
+        <a class="btn btn-primary" href="tickets.html">Buy now</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="newsletter-title">
+      <div class="container grid-split">
+        <div class="reveal">
+          <span class="eyebrow pink">Newsletter</span>
+          <h2 id="newsletter-title">Be the first to know</h2>
+          <p class="lead">New artists, ticket drops and set times, straight to your inbox.</p>
+        </div>
+        <form id="newsletter-form" class="inline-form reveal" novalidate>
+          <div class="field">
+            <label for="nl-email">Your email</label>
+            <input id="nl-email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required aria-describedby="nl-email-error">
+            <span class="error-msg" id="nl-email-error" aria-live="polite"></span>
+          </div>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+          <p class="alert success" id="nl-success" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-big" aria-hidden="true">Sunny Hill <span>2027</span></p>
+      <div class="footer-grid">
+        <section aria-labelledby="footer-about">
+          <h2 id="footer-about">About</h2>
+          <p>Four days of music on the hills of Prishtina. A student project for the course
+            “Client-Side Web Programming” at the University of Prishtina.</p>
+          <ul class="socials" aria-label="Social media">
+            <li><a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener">IG</a></li>
+            <li><a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener">FB</a></li>
+            <li><a href="https://www.youtube.com" aria-label="YouTube" target="_blank" rel="noopener">YT</a></li>
+            <li><a href="https://www.tiktok.com" aria-label="TikTok" target="_blank" rel="noopener">TT</a></li>
+          </ul>
+        </section>
+        <nav aria-labelledby="footer-nav">
+          <h2 id="footer-nav">Pages</h2>
+          <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lineup.html">Lineup</a></li>
+          <li><a href="program.html">Schedule</a></li>
+          <li><a href="info.html">Info &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="tickets.html">Tickets</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-dates">
+          <h2 id="footer-dates">Dates</h2>
+          <ul>
+            <li><time datetime="2027-07-29">29 July</time> – <time datetime="2027-08-01">1 August 2027</time></li>
+            <li>Gates open at 17:00</li>
+            <li>4 days · 3 stages</li>
+          </ul>
+        </section>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact">Contact</h2>
+          <address>
+            Prishtina, Kosovo<br>
+            <a href="mailto:info@sunnyhill-project.test">info@sunnyhill-project.test</a><br>
+            <a href="tel:+38344000000">+383 44 000 000</a>
+          </address>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2027</span> Sunny Hill Festival · Student project, not the official website</p>
+        <p>University of Prishtina · FIEK</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/vendor/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

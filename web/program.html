@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule – Sunny Hill Festival 2027</title>
+  <meta name="description" content="Sunny Hill Festival 2027 set times by day and stage: Main Stage, Hill Stage and Sunset Stage.">
+  <meta name="keywords" content="Sunny Hill Festival, 2027, Prishtina, Kosovo, music festival, lineup, tickets">
+  <meta name="author" content="Student project team – Client-Side Web Programming, University of Prishtina">
+  <meta name="theme-color" content="#1c1c1e">
+  <meta property="og:title" content="Schedule – Sunny Hill Festival 2027">
+  <meta property="og:description" content="Sunny Hill Festival 2027 set times by day and stage: Main Stage, Hill Stage and Sunset Stage.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/hero-crowd.jpg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Sunny Hill Festival home">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">Sunny Hill<small>Festival 2027</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span class="visually-hidden">Open menu</span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lineup.html">Lineup</a></li>
+          <li><a href="program.html">Schedule</a></li>
+          <li><a href="info.html">Info &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a href="tickets.html">Tickets</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <aside class="announce" aria-label="Announcement">
+    <span>Early Bird tickets are live — save 15% with code <strong>EARLYBIRD</strong></span>
+    <img class="sun-sticker" src="img/sun-sticker.svg" alt="" width="64" height="64">
+    <a href="tickets.html">Buy now</a>
+  </aside>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Schedule</li>
+          </ol>
+        </nav>
+        <h1>The <span class="text-yellow">Schedule</span></h1>
+        <p class="lead">Set times for every day and every stage. Pick a day and filter by the stage you care about.</p>
+      </div>
+    </section>
+
+    <section class="section tight" aria-labelledby="program-title">
+      <div class="container">
+        <h2 id="program-title" class="visually-hidden">Set times</h2>
+        <div class="filter-bar">
+          <div class="tabs" role="tablist" aria-label="Festival days">
+            <button class="chip" type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" aria-pressed="true" tabindex="0">Thu 29</button>
+            <button class="chip" type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" aria-pressed="false" tabindex="-1">Fri 30</button>
+            <button class="chip" type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" aria-pressed="false" tabindex="-1">Sat 31</button>
+            <button class="chip" type="button" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" aria-pressed="false" tabindex="-1">Sun 1</button>
+          </div>
+          <div class="field">
+            <label for="stage-filter">Show stage</label>
+            <div class="select-control">
+              <select id="stage-filter">
+                <option value="all">All stages</option>
+                <option value="Main Stage">Main Stage</option>
+                <option value="Hill Stage">Hill Stage</option>
+                <option value="Sunset Stage">Sunset Stage</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel table-wrap" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+          <table>
+            <caption>Thursday, 29 July 2027</caption>
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Artist</th>
+                <th scope="col">Stage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-stage="—">
+                <td class="time-cell"><time datetime="2027-07-29T17:00">17:00</time></td>
+                <th scope="row">Gates open</th>
+                <td>—</td>
+              </tr>
+              <tr data-stage="Sunset Stage">
+                <td class="time-cell"><time datetime="2027-07-29T19:30">19:30</time></td>
+                <th scope="row">Arbër Vale</th>
+                <td><span class="stage-dot stage-sunset" aria-hidden="true"></span>Sunset Stage</td>
+              </tr>
+              <tr data-stage="Hill Stage">
+                <td class="time-cell"><time datetime="2027-07-29T21:00">21:00</time></td>
+                <th scope="row">The Midnight Echo</th>
+                <td><span class="stage-dot stage-hill" aria-hidden="true"></span>Hill Stage</td>
+              </tr>
+              <tr data-stage="Main Stage">
+                <td class="time-cell"><time datetime="2027-07-29T22:30">22:30</time></td>
+                <th scope="row">Nova Lumen</th>
+                <td><span class="stage-dot stage-main" aria-hidden="true"></span>Main Stage</td>
+              </tr>
+              <tr data-stage="Hill Stage">
+                <td class="time-cell"><time datetime="2027-07-29T23:00">23:00</time></td>
+                <th scope="row">Velvet Rays</th>
+                <td><span class="stage-dot stage-hill" aria-hidden="true"></span>Hill Stage</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="tab-panel table-wrap" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+          <table>
+            <caption>Friday, 30 July 2027</caption>
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Artist</th>
+                <th scope="col">Stage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-stage="—">
+                <td class="time-cell"><time datetime="2027-07-30T17:00">17:00</time></td>
+                <th scope="row">Gates open</th>
+                <td>—</td>
+              </tr>
+              <tr data-stage="Hill Stage">
+                <td class="time-cell"><time datetime="2027-07-30T19:00">19:00</time></td>
+                <th scope="row">Lira Moon</th>
+                <td><span class="stage-dot stage-hill" aria-hidden="true"></span>Hill Stage</td>
+              </tr>
+              <tr data-stage="Main Stage">
+                <td class="time-cell"><time datetime="2027-07-30T20:30">20:30</time></td>
+                <th scope="row">The Iron Hills</th>
+                <td><span class="stage-dot stage-main" aria-hidden="true"></span>Main Stage</td>
+              </tr>
+              <tr data-stage="Sunset Stage">
+                <td class="time-cell"><time datetime="2027-07-30T21:30">21:30</time></td>
+                <th scope="row">Kosmo Kids</th>
+                <td><span class="stage-dot stage-sunset" aria-hidden="true"></span>Sunset Stage</td>
+              </tr>
+              <tr data-stage="Main Stage">
+                <td class="time-cell"><time datetime="2027-07-30T22:45">22:45</time></td>
+                <th scope="row">Dua Skyline</th>
+                <td><span class="stage-dot stage-main" aria-hidden="true"></span>Main Stage</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="tab-panel table-wrap" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+          <table>
+            <caption>Saturday, 31 July 2027</caption>
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Artist</th>
+                <th scope="col">Stage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-stage="—">
+                <td class="time-cell"><time datetime="2027-07-31T17:00">17:00</time></td>
+                <th scope="row">Gates open</th>
+                <td>—</td>
+              </tr>
+              <tr data-stage="Hill Stage">
+                <td class="time-cell"><time datetime="2027-07-31T20:00">20:00</time></td>
+                <th scope="row">Echo Valley</th>
+                <td><span class="stage-dot stage-hill" aria-hidden="true"></span>Hill Stage</td>
+              </tr>
+              <tr data-stage="Hill Stage">
+                <td class="time-cell"><time datetime="2027-07-31T21:45">21:45</time></td>
+                <th scope="row">Blerta Vox</th>
+                <td><span class="stage-dot stage-hill" aria-hidden="true"></span>Hill Stage</td>
+              </tr>
+              <tr data-stage="Main Stage">
+                <td class="time-cell"><time datetime="2027-07-31T22:00">22:00</time></td>
+                <th scope="row">Saint Elba</th>
+                <td><span class="stage-dot stage-main" aria-hidden="true"></span>Main Stage</td>
+              </tr>
+              <tr data-stage="Sunset Stage">
+                <td class="time-cell"><time datetime="2027-07-31T23:30">23:30</time></td>
+                <th scope="row">Orbit Nine</th>
+                <td><span class="stage-dot stage-sunset" aria-hidden="true"></span>Sunset Stage</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="tab-panel table-wrap" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+          <table>
+            <caption>Sunday, 1 August 2027</caption>
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Artist</th>
+                <th scope="col">Stage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-stage="—">
+                <td class="time-cell"><time datetime="2027-08-01T17:00">17:00</time></td>
+                <th scope="row">Gates open</th>
+                <td>—</td>
+              </tr>
+              <tr data-stage="Sunset Stage">
+                <td class="time-cell"><time datetime="2027-08-01T19:00">19:00</time></td>
+                <th scope="row">Prishtina Strings</th>
+                <td><span class="stage-dot stage-sunset" aria-hidden="true"></span>Sunset Stage</td>
+              </tr>
+              <tr data-stage="Main Stage">
+                <td class="time-cell"><time datetime="2027-08-01T21:00">21:00</time></td>
+                <th scope="row">Neon Tribe</th>
+                <td><span class="stage-dot stage-main" aria-hidden="true"></span>Main Stage</td>
+              </tr>
+              <tr data-stage="Hill Stage">
+                <td class="time-cell"><time datetime="2027-08-01T22:30">22:30</time></td>
+                <th scope="row">Sunrise Collective</th>
+                <td><span class="stage-dot stage-hill" aria-hidden="true"></span>Hill Stage</td>
+              </tr>
+              <tr data-stage="Main Stage">
+                <td class="time-cell"><time datetime="2027-08-01T23:15">23:15</time></td>
+                <th scope="row">Zero Gravity</th>
+                <td><span class="stage-dot stage-main" aria-hidden="true"></span>Main Stage</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="hint" id="program-note" style="margin-top:1rem" aria-live="polite">Set times can change. Check this page on the day.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="stages-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow pink">Where to go</span>
+            <h2 id="stages-title">The stages</h2>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="card feature-card reveal"><span class="num">40 000 people</span><h3><span class="stage-dot stage-main" aria-hidden="true"></span>Main Stage</h3><p>The big one. Every night ends here with the headliner.</p></article>
+          <article class="card feature-card reveal"><span class="num">8 000 people</span><h3><span class="stage-dot stage-hill" aria-hidden="true"></span>Hill Stage</h3><p>On top of the hill, for indie, rock and R&amp;B.</p></article>
+          <article class="card feature-card reveal"><span class="num">5 000 people</span><h3><span class="stage-dot stage-sunset" aria-hidden="true"></span>Sunset Stage</h3><p>DJ sets from sunset until after midnight.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-big" aria-hidden="true">Sunny Hill <span>2027</span></p>
+      <div class="footer-grid">
+        <section aria-labelledby="footer-about">
+          <h2 id="footer-about">About</h2>
+          <p>Four days of music on the hills of Prishtina. A student project for the course
+            “Client-Side Web Programming” at the University of Prishtina.</p>
+          <ul class="socials" aria-label="Social media">
+            <li><a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener">IG</a></li>
+            <li><a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener">FB</a></li>
+            <li><a href="https://www.youtube.com" aria-label="YouTube" target="_blank" rel="noopener">YT</a></li>
+            <li><a href="https://www.tiktok.com" aria-label="TikTok" target="_blank" rel="noopener">TT</a></li>
+          </ul>
+        </section>
+        <nav aria-labelledby="footer-nav">
+          <h2 id="footer-nav">Pages</h2>
+          <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lineup.html">Lineup</a></li>
+          <li><a href="program.html">Schedule</a></li>
+          <li><a href="info.html">Info &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="tickets.html">Tickets</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-dates">
+          <h2 id="footer-dates">Dates</h2>
+          <ul>
+            <li><time datetime="2027-07-29">29 July</time> – <time datetime="2027-08-01">1 August 2027</time></li>
+            <li>Gates open at 17:00</li>
+            <li>4 days · 3 stages</li>
+          </ul>
+        </section>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact">Contact</h2>
+          <address>
+            Prishtina, Kosovo<br>
+            <a href="mailto:info@sunnyhill-project.test">info@sunnyhill-project.test</a><br>
+            <a href="tel:+38344000000">+383 44 000 000</a>
+          </address>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2027</span> Sunny Hill Festival · Student project, not the official website</p>
+        <p>University of Prishtina · FIEK</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/vendor/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/program.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Info & FAQ – Sunny Hill Festival 2027</title>
+  <meta name="description" content="Practical information for Sunny Hill Festival 2027: how to get there, the site map, house rules, what to bring and FAQs.">
+  <meta name="keywords" content="Sunny Hill Festival, 2027, Prishtina, Kosovo, music festival, lineup, tickets">
+  <meta name="author" content="Student project team – Client-Side Web Programming, University of Prishtina">
+  <meta name="theme-color" content="#1c1c1e">
+  <meta property="og:title" content="Info & FAQ – Sunny Hill Festival 2027">
+  <meta property="og:description" content="Practical information for Sunny Hill Festival 2027: how to get there, the site map, house rules, what to bring and FAQs.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/hero-crowd.jpg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Sunny Hill Festival home">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">Sunny Hill<small>Festival 2027</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span class="visually-hidden">Open menu</span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lineup.html">Lineup</a></li>
+          <li><a href="program.html">Schedule</a></li>
+          <li><a href="info.html">Info &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a href="tickets.html">Tickets</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <aside class="announce" aria-label="Announcement">
+    <span>Early Bird tickets are live — save 15% with code <strong>EARLYBIRD</strong></span>
+    <img class="sun-sticker" src="img/sun-sticker.svg" alt="" width="64" height="64">
+    <a href="tickets.html">Buy now</a>
+  </aside>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Info &amp; FAQ</li>
+          </ol>
+        </nav>
+        <h1>Info &amp; <span class="text-yellow">FAQ</span></h1>
+        <p class="lead">How to get there, what to bring and answers to the most common questions.</p>
+      </div>
+    </section>
+
+    <section class="section tight" aria-labelledby="location-title">
+      <div class="container grid-split">
+        <figure class="map-figure reveal">
+          <img src="img/festival-map.svg" alt="Festival map: Main Stage on the left, Hill Stage on the right, Sunset Stage at the bottom right, food area in the middle, camping at the bottom left and the entrance at the top right" width="800" height="500" loading="lazy">
+          <figcaption>Festival grounds map</figcaption>
+        </figure>
+        <article class="reveal">
+          <span class="eyebrow">Getting there</span>
+          <h2 id="location-title">How to get there</h2>
+          <p>The festival grounds are about 10 minutes from Prishtina city centre. Public transport or the free shuttle is the easiest way.</p>
+          <ul class="info-list">
+            <li><strong>Free shuttle:</strong> from Skanderbeg Square every 20 minutes from 16:00.</li>
+            <li><strong>Taxi:</strong> a dedicated drop-off point at the main entrance.</li>
+            <li><strong>Car:</strong> paid parking (€15), opens at 15:00.</li>
+            <li><strong>Bike:</strong> free bike parking next to the entrance.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="rules-title" style="padding-top:0">
+      <div class="container grid-2">
+        <article class="card reveal">
+          <span class="eyebrow pink">Before you go</span>
+          <h2 id="rules-title">House rules</h2>
+          <ol class="info-list">
+            <li>Keep your ticket and ID with you at all times.</li>
+            <li>No glass, weapons or fireworks.</li>
+            <li>Respect the staff and other visitors.</li>
+            <li>Use the recycling bins.</li>
+          </ol>
+        </article>
+        <article class="card reveal">
+          <span class="eyebrow">Checklist</span>
+          <h2 id="packing-title">What to bring</h2>
+          <div class="progress" aria-hidden="true"><span id="packing-bar"></span></div>
+          <p class="hint" id="packing-progress" aria-live="polite">0 of 6 packed</p>
+          <ul class="option-list" aria-labelledby="packing-title">
+            <li><label class="option" for="pack-1"><input type="checkbox" id="pack-1"> Ticket and ID</label></li>
+            <li><label class="option" for="pack-2"><input type="checkbox" id="pack-2"> Sunscreen</label></li>
+            <li><label class="option" for="pack-3"><input type="checkbox" id="pack-3"> Empty water bottle</label></li>
+            <li><label class="option" for="pack-4"><input type="checkbox" id="pack-4"> Power bank</label></li>
+            <li><label class="option" for="pack-5"><input type="checkbox" id="pack-5"> Light jacket for the night</label></li>
+            <li><label class="option" for="pack-6"><input type="checkbox" id="pack-6"> Earplugs</label></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title" style="padding-top:0">
+      <div class="container">
+        <div class="faq-head">
+          <span class="eyebrow">Answers to your questions</span>
+          <h2 id="faq-title">Frequently asked questions</h2>
+          <button class="btn btn-ghost" type="button" id="faq-toggle-all">Expand all</button>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-q-1">Where does the festival take place?</button></h3>
+            <div class="faq-answer" id="faq-1" role="region" aria-labelledby="faq-q-1"><p>In Prishtina, at the festival grounds close to the city centre. Free shuttle buses leave the centre every 20 minutes.</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-q-2">How old do I need to be?</button></h3>
+            <div class="faq-answer" id="faq-2" role="region" aria-labelledby="faq-q-2"><p>The minimum age without a parent is 16. Children under 12 enter free with a parent.</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-q-3">Can I bring food and drinks?</button></h3>
+            <div class="faq-answer" id="faq-3" role="region" aria-labelledby="faq-q-3"><p>You can bring one empty plastic bottle for water. Outside food and drinks are not allowed, but there are 30+ food stands inside.</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-q-4">Can I get a refund?</button></h3>
+            <div class="faq-answer" id="faq-4" role="region" aria-labelledby="faq-q-4"><p>Tickets are not refundable, but you can transfer your ticket to someone else up to 7 days before the festival.</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-q-5">Is the festival accessible?</button></h3>
+            <div class="faq-answer" id="faq-5" role="region" aria-labelledby="faq-q-5"><p>Yes. There are viewing platforms in front of every stage, accessible toilets and parking next to the entrance.</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-q-6">What happens if it rains?</button></h3>
+            <div class="faq-answer" id="faq-6" role="region" aria-labelledby="faq-q-6"><p>The festival goes on in the rain. Bring a rain jacket; umbrellas are not allowed in front of the stages.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-big" aria-hidden="true">Sunny Hill <span>2027</span></p>
+      <div class="footer-grid">
+        <section aria-labelledby="footer-about">
+          <h2 id="footer-about">About</h2>
+          <p>Four days of music on the hills of Prishtina. A student project for the course
+            “Client-Side Web Programming” at the University of Prishtina.</p>
+          <ul class="socials" aria-label="Social media">
+            <li><a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener">IG</a></li>
+            <li><a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener">FB</a></li>
+            <li><a href="https://www.youtube.com" aria-label="YouTube" target="_blank" rel="noopener">YT</a></li>
+            <li><a href="https://www.tiktok.com" aria-label="TikTok" target="_blank" rel="noopener">TT</a></li>
+          </ul>
+        </section>
+        <nav aria-labelledby="footer-nav">
+          <h2 id="footer-nav">Pages</h2>
+          <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lineup.html">Lineup</a></li>
+          <li><a href="program.html">Schedule</a></li>
+          <li><a href="info.html">Info &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="tickets.html">Tickets</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-dates">
+          <h2 id="footer-dates">Dates</h2>
+          <ul>
+            <li><time datetime="2027-07-29">29 July</time> – <time datetime="2027-08-01">1 August 2027</time></li>
+            <li>Gates open at 17:00</li>
+            <li>4 days · 3 stages</li>
+          </ul>
+        </section>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact">Contact</h2>
+          <address>
+            Prishtina, Kosovo<br>
+            <a href="mailto:info@sunnyhill-project.test">info@sunnyhill-project.test</a><br>
+            <a href="tel:+38344000000">+383 44 000 000</a>
+          </address>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2027</span> Sunny Hill Festival · Student project, not the official website</p>
+        <p>University of Prishtina · FIEK</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/vendor/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/info.js"></script>
+</body>
+</html>

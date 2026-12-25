@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Festival site map">
+  <rect width="800" height="500" fill="#262628"/>
+  <g stroke="#3c3c40" stroke-width="1">
+    <path d="M0 50H800M0 100H800M0 150H800M0 200H800M0 250H800M0 300H800M0 350H800M0 400H800M0 450H800"/>
+    <path d="M50 0V500M100 0V500M150 0V500M200 0V500M250 0V500M300 0V500M350 0V500M400 0V500M450 0V500M500 0V500M550 0V500M600 0V500M650 0V500M700 0V500M750 0V500"/>
+  </g>
+  <path d="M700 70 C560 110 470 120 400 230 C340 330 220 360 90 400" fill="none" stroke="#ffc21a" stroke-width="6" stroke-dasharray="14 10"/>
+  <g font-family="Courier New, monospace" font-weight="700" font-size="17" text-anchor="middle">
+    <rect x="80" y="90" width="210" height="110" fill="#ff2e88"/><text x="185" y="152" fill="#1c1c1e">MAIN STAGE</text>
+    <rect x="500" y="140" width="190" height="90" fill="#ffc21a"/><text x="595" y="191" fill="#1c1c1e">HILL STAGE</text>
+    <rect x="520" y="300" width="190" height="90" fill="#f5f5f5"/><text x="615" y="351" fill="#1c1c1e">SUNSET STAGE</text>
+    <rect x="330" y="270" width="140" height="70" fill="none" stroke="#f5f5f5" stroke-width="2"/><text x="400" y="311" fill="#f5f5f5">FOOD</text>
+    <rect x="60" y="370" width="170" height="80" fill="none" stroke="#f5f5f5" stroke-width="2"/><text x="145" y="416" fill="#f5f5f5">CAMPING</text>
+    <rect x="640" y="30" width="130" height="56" fill="#1c1c1e" stroke="#ffc21a" stroke-width="2"/><text x="705" y="64" fill="#ffc21a">ENTRANCE</text>
+  </g>
+</svg>

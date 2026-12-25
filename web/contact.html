@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Sunny Hill Festival 2027</title>
+  <meta name="description" content="Contact the Sunny Hill Festival 2027 team about tickets, volunteering, partnerships or press accreditation.">
+  <meta name="keywords" content="Sunny Hill Festival, 2027, Prishtina, Kosovo, music festival, lineup, tickets">
+  <meta name="author" content="Student project team – Client-Side Web Programming, University of Prishtina">
+  <meta name="theme-color" content="#1c1c1e">
+  <meta property="og:title" content="Contact – Sunny Hill Festival 2027">
+  <meta property="og:description" content="Contact the Sunny Hill Festival 2027 team about tickets, volunteering, partnerships or press accreditation.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/hero-crowd.jpg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Sunny Hill Festival home">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">Sunny Hill<small>Festival 2027</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span class="visually-hidden">Open menu</span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lineup.html">Lineup</a></li>
+          <li><a href="program.html">Schedule</a></li>
+          <li><a href="info.html">Info &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a href="tickets.html">Tickets</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <aside class="announce" aria-label="Announcement">
+    <span>Early Bird tickets are live — save 15% with code <strong>EARLYBIRD</strong></span>
+    <img class="sun-sticker" src="img/sun-sticker.svg" alt="" width="64" height="64">
+    <a href="tickets.html">Buy now</a>
+  </aside>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Contact</li>
+          </ol>
+        </nav>
+        <h1>Get in <span class="text-yellow">touch</span></h1>
+        <p class="lead">Questions about tickets, volunteering or partnerships? Send us a message and we reply within 48 hours.</p>
+      </div>
+    </section>
+
+    <section class="section tight" aria-labelledby="contact-title">
+      <div class="container grid-split">
+        <form id="contact-form" class="form-card" novalidate>
+          <h2 id="contact-title">Send a message</h2>
+          <div class="form-grid">
+            <div class="field">
+              <label for="c-name">Name <span class="req">*</span></label>
+              <input id="c-name" name="name" type="text" autocomplete="name" required aria-describedby="c-name-error">
+              <span class="error-msg" id="c-name-error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="c-email">Email <span class="req">*</span></label>
+              <input id="c-email" name="email" type="email" autocomplete="email" required aria-describedby="c-email-error">
+              <span class="error-msg" id="c-email-error" aria-live="polite"></span>
+            </div>
+            <div class="field full">
+              <label for="c-subject">Subject <span class="req">*</span></label>
+              <div class="select-control">
+                <select id="c-subject" name="subject" required aria-describedby="c-subject-error">
+                  <option value="">Choose a subject</option>
+                  <option value="tickets">Tickets</option>
+                  <option value="volunteer">Volunteering</option>
+                  <option value="partnership">Partnership / sponsorship</option>
+                  <option value="press">Press &amp; accreditation</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <span class="error-msg" id="c-subject-error" aria-live="polite"></span>
+            </div>
+            <div class="field full">
+              <label for="c-message">Message <span class="req">*</span></label>
+              <textarea id="c-message" name="message" rows="6" maxlength="500" required aria-describedby="c-count c-message-error"></textarea>
+              <span class="char-count" id="c-count">0 / 500</span>
+              <span class="error-msg" id="c-message-error" aria-live="polite"></span>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit" id="contact-btn">Send message</button>
+          <div class="alert success" id="contact-success" role="status"></div>
+        </form>
+
+        <aside aria-labelledby="direct-title" style="display:grid;gap:1.5rem">
+          <article class="card reveal">
+            <span class="eyebrow">Direct</span>
+            <h2 id="direct-title">Contact details</h2>
+            <dl>
+              <dt class="eyebrow pink" style="margin:0">Email</dt>
+              <dd style="margin:0 0 1rem"><a href="mailto:info@sunnyhill-project.test">info@sunnyhill-project.test</a></dd>
+              <dt class="eyebrow pink" style="margin:0">Phone</dt>
+              <dd style="margin:0 0 1rem"><a href="tel:+38344000000">+383 44 000 000</a></dd>
+              <dt class="eyebrow pink" style="margin:0">Office hours</dt>
+              <dd style="margin:0 0 1rem">Monday – Friday, 09:00 – 17:00</dd>
+            </dl>
+            <address>Festival Street, 10000 Prishtina, Kosovo</address>
+          </article>
+          <article class="card reveal">
+            <span class="eyebrow">Join the team</span>
+            <h2>Volunteer</h2>
+            <p>Every year 500+ young people help run the festival and get free entry on their days off.</p>
+            <a class="btn btn-outline" href="#c-subject" id="volunteer-link">Apply now</a>
+          </article>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-big" aria-hidden="true">Sunny Hill <span>2027</span></p>
+      <div class="footer-grid">
+        <section aria-labelledby="footer-about">
+          <h2 id="footer-about">About</h2>
+          <p>Four days of music on the hills of Prishtina. A student project for the course
+            “Client-Side Web Programming” at the University of Prishtina.</p>
+          <ul class="socials" aria-label="Social media">
+            <li><a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener">IG</a></li>
+            <li><a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener">FB</a></li>
+            <li><a href="https://www.youtube.com" aria-label="YouTube" target="_blank" rel="noopener">YT</a></li>
+            <li><a href="https://www.tiktok.com" aria-label="TikTok" target="_blank" rel="noopener">TT</a></li>
+          </ul>
+        </section>
+        <nav aria-labelledby="footer-nav">
+          <h2 id="footer-nav">Pages</h2>
+          <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lineup.html">Lineup</a></li>
+          <li><a href="program.html">Schedule</a></li>
+          <li><a href="info.html">Info &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="tickets.html">Tickets</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-dates">
+          <h2 id="footer-dates">Dates</h2>
+          <ul>
+            <li><time datetime="2027-07-29">29 July</time> – <time datetime="2027-08-01">1 August 2027</time></li>
+            <li>Gates open at 17:00</li>
+            <li>4 days · 3 stages</li>
+          </ul>
+        </section>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact">Contact</h2>
+          <address>
+            Prishtina, Kosovo<br>
+            <a href="mailto:info@sunnyhill-project.test">info@sunnyhill-project.test</a><br>
+            <a href="tel:+38344000000">+383 44 000 000</a>
+          </address>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2027</span> Sunny Hill Festival · Student project, not the official website</p>
+        <p>University of Prishtina · FIEK</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/vendor/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
