@@ -59,7 +59,7 @@ sunny-hill-2027/
 │   ├── fonts/               # Archivo + Space Mono (OFL licence)
 │   └── img/
 ├── react-lineup/            # Separate project: Lineup page in React + Material UI
-└── docs/                    # Team guide, presentation plan, requirements checklist
+└── docs/                    # Team guide, presentation plan, requirements checklist only for team
 ```
 
 ## Pages
