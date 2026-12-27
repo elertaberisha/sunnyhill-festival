@@ -18,7 +18,7 @@ A website for the 2027 edition of Sunny Hill Festival in Prishtina. This is a st
 
 ## Links
 
-- Repository: _add link_
+- Repository: https://github.com/elertaberisha/sunnyhill-festival
 - Live site (GitHub Pages): _add link_
 - Kanban board (GitHub Projects): _add link_
 
