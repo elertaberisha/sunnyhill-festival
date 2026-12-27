@@ -10,11 +10,11 @@ A website for the 2027 edition of Sunny Hill Festival in Prishtina. This is a st
 
 | Name | Role | Pages / parts |
 |---|---|---|
-| _Name Surname_ | Project lead | Shared header, footer, `main.js`, reviews and merges |
-| _Name Surname_ | Developer | Home |
-| _Name Surname_ | Developer | Lineup + React project |
-| _Name Surname_ | Developer | Tickets |
-| _Name Surname_ | Developer | Schedule, Info & FAQ, Contact |
+| Elerta Berisha | Project lead | Shared header, footer, `main.js`, reviews and merges |
+| Fletza Osmanaj | Developer | Home |
+| Adem Shkreta | Developer | Lineup + React project |
+| Elerta Berisha | Developer | Tickets |
+| Elerta Berisha | Developer | Schedule, Info & FAQ, Contact |
 
 ## Links
 
